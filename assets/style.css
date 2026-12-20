@@ -1,12 +1,13 @@
-/* Colours: placeholder "night shift" palette until the company logo is in.
-   To match the logo, change only these six values. */
+/* Colours from the Salaria Enterprises logo: blue S, red L, purple ring on black. */
 :root {
-  --night: #172036;   /* pod shell, dark sections */
-  --ink: #1e2433;     /* body text */
-  --lamp: #f0b449;    /* accent: the reading lamp */
-  --mist: #eef2f7;    /* page background */
-  --steel: #5b6779;   /* quiet text */
-  --line: #d3dae4;    /* rules and borders */
+  --night: #0e0a1c;   /* logo black, with a touch of the purple ring */
+  --ink: #1a1630;     /* body text */
+  --lamp: #3ca5e9;    /* accent: logo blue */
+  --red: #e43030;     /* logo red, used sparingly */
+  --violet: #442699;  /* logo purple ring */
+  --mist: #f3f2f8;    /* page background */
+  --steel: #5d5873;   /* quiet text */
+  --line: #dcd8e8;    /* rules and borders */
 
   --paper: #ffffff;
   --display: "Zen Kaku Gothic New", "Hiragino Sans", system-ui, sans-serif;
@@ -41,17 +42,17 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.05rem; }
 .brand svg { width: 30px; height: 30px; }
-.brand small { display: block; font: 400 .78rem/1.2 var(--body); color: #aeb8c9; }
+.brand small { display: block; font: 400 .78rem/1.2 var(--body); color: #b4afc8; }
 .nav { display: flex; gap: .25rem; }
-.nav a { text-decoration: none; padding: .55rem .85rem; border-radius: 999px; color: #d6dcea; font-size: .98rem; }
+.nav a { text-decoration: none; padding: .55rem .85rem; border-radius: 999px; color: #dcd8ea; font-size: .98rem; }
 .nav a:hover { color: #fff; background: rgba(255,255,255,.08); }
 .nav a[aria-current="page"] { color: var(--night); background: var(--lamp); }
 .menu-btn { display: none; background: none; border: 1px solid rgba(255,255,255,.3); color: #fff; border-radius: 8px; padding: .45rem .8rem; font: inherit; cursor: pointer; }
 
 /* Hero (home) */
-.hero { background: var(--night); color: #fff; overflow: hidden; }
+.hero { background: var(--night); color: #fff; overflow: hidden; border-bottom: 4px solid var(--violet); }
 .hero .wrap { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 2.5rem; padding-block: 4.5rem 5rem; }
-.hero p { color: #c9d1df; font-size: 1.15rem; }
+.hero p { color: #cdc9dd; font-size: 1.15rem; }
 .hero .pod-art { width: 100%; }
 .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
 .btn { display: inline-block; text-decoration: none; font-weight: 700; padding: .85rem 1.35rem; border-radius: 10px; border: 2px solid transparent; cursor: pointer; font: 700 1rem/1.2 var(--body); }
@@ -68,7 +69,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 
 /* Page head (inner pages) */
 .page-head { background: var(--night); color: #fff; padding-block: 3.5rem 3rem; }
-.page-head p { color: #c9d1df; font-size: 1.12rem; }
+.page-head p { color: #cdc9dd; font-size: 1.12rem; }
 
 /* Sections */
 .section { padding-block: 4.5rem; }
@@ -106,7 +107,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .steps li b { display: block; font-family: var(--display); margin-bottom: .2rem; }
 .steps li span { color: var(--steel); font-size: .98rem; }
 
-.note { background: #fff7e6; border: 1px solid #f1d59a; border-radius: 14px; padding: 1.4rem 1.5rem; }
+.note { background: #eaf5fd; border: 1px solid #b5dcf6; border-radius: 14px; padding: 1.4rem 1.5rem; }
 .note h3 { margin-bottom: .6rem; }
 .note ul { margin: 0; padding-left: 1.2rem; }
 .note li { margin-bottom: .4rem; max-width: 75ch; }
@@ -114,7 +115,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 /* Market page */
 .timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--ink); }
 .timeline li { position: relative; padding: 0 0 2rem 1.75rem; }
-.timeline li::before { content: ""; position: absolute; left: -7px; top: .45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--lamp); border: 2px solid var(--ink); }
+.timeline li::before { content: ""; position: absolute; left: -7px; top: .45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--red); border: 2px solid var(--ink); }
 .timeline time { font-family: var(--display); font-weight: 700; font-size: 1.25rem; display: block; }
 
 .player { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem 1.6rem; }
@@ -143,7 +144,7 @@ textarea { min-height: 120px; resize: vertical; }
 .hint { color: var(--steel); font-size: .95rem; }
 
 /* Footer */
-.foot { background: var(--night); color: #aeb8c9; padding-block: 2.5rem; font-size: .95rem; }
+.foot { background: var(--night); color: #b4afc8; padding-block: 2.5rem; font-size: .95rem; }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
 .foot a { color: #fff; }
 .foot p { margin: 0; }
