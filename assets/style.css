@@ -180,3 +180,19 @@ textarea { min-height: 120px; resize: vertical; }
 .section.band + .section { border-top: 0; }
 .band .lead { color: #e2dcf7; }
 .band p { color: #f3f0fc; }
+
+/* "Where it fits": band in the logo blue (darkened so white text stays readable). */
+.band-blue { background: linear-gradient(135deg, #1f78c2 0%, #14508a 100%); color: #fff; border-top: 0; }
+.section.band-blue + .section { border-top: 0; }
+.band-blue .uses { border-top-color: #fff; }
+.band-blue .uses li { border-bottom-color: rgba(255,255,255,.28); }
+.band-blue .uses li span { color: #e3f1fc; }
+
+/* "The market": the three numbers take the three logo colours. */
+.market .facts-strip { background: none; border: 0; gap: 1rem; }
+.market .facts-strip div { border-radius: 14px; color: #fff; }
+.market .facts-strip div + div { border-left: 0; border-top: 0; }
+.market .facts-strip div:nth-child(1) { background: #1f78c2; }
+.market .facts-strip div:nth-child(2) { background: #c42525; }
+.market .facts-strip div:nth-child(3) { background: var(--violet); }
+.market .facts-strip span { color: rgba(255,255,255,.88); }
