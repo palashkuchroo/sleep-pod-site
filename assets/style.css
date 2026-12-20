@@ -174,3 +174,9 @@ textarea { min-height: 120px; resize: vertical; }
 .top { border-bottom: 1px solid var(--line); }
 .foot { border-top: 4px solid var(--violet); }
 .skip:focus { color: #07050f; }
+
+/* "Why a pod" band: filled with the logo's purple ring, with a red edge from the L. */
+.band { background: linear-gradient(135deg, var(--violet) 0%, #2f1a78 100%); color: #fff; border-top: 0; border-left: 6px solid var(--red); }
+.section.band + .section { border-top: 0; }
+.band .lead { color: #e2dcf7; }
+.band p { color: #f3f0fc; }
